@@ -51,7 +51,7 @@
 **on the keyboard:** problem solving in C++ and Python ·
 I like to build things i want to use
 
-**currently building:** [Moodie](https://github.com/merelyacryptid/moodie) · [Phokus](https://github.com/merelyacryptid/phokus)
+**currently building:** [lookMeUp](https://github.com/merelyacryptid/lookMeUp) · [Moodie](https://github.com/merelyacryptid/moodie) · [Phokus](https://github.com/merelyacryptid/phokus)
 
 **off the keyboard:** art · music · books · bunnies
 
