@@ -5,7 +5,13 @@
 </p>
 
 ---
+### highlights
 
+- **Winner, Smart India Hackathon 2025** · PS ID 25233
+- **Cybersecurity Research Intern** @ NTRO
+- **Mentor** @ Coders' Club IIIT Kottayam
+
+---
 ### tech stack
 
 **languages**  
@@ -38,13 +44,6 @@
 <p align="center">
   <img src="https://github-readme-stats-gules-five-27.vercel.app/api?username=merelyacryptid&show_icons=true&include_all_commits=true&hide=issues,contribs&show=prs_merged&hide_border=true&bg_color=00000000&title_color=FFD60A&icon_color=FFC300&text_color=FFE066" />
 </p>
-
----
-### highlights
-
-- **Winner, Smart India Hackathon 2025** · PS ID 25233
-- **Cybersecurity Research Intern** @ NTRO
-- **Mentor** @ Coders' Club IIIT Kottayam
 
 ---
 
