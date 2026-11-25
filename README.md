@@ -52,7 +52,7 @@ I like to build things i want to use
 
 **currently building:** [lookMeUp](https://github.com/merelyacryptid/lookMeUp) · [Moodie](https://github.com/merelyacryptid/moodie) · [Phokus](https://github.com/merelyacryptid/phokus)
 
-**off the keyboard:** art · music · books · bunnies
+**off the keyboard:**[ art ](https://www.instagram.com/tsu.mss/)· music · books · bunnies
 
 ---
 
